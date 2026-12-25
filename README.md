@@ -16,6 +16,7 @@
 
 ## 프로젝트 파일
 
+- 노션 · [호남 IS 해커톤](https://app.notion.com/p/IS-3891fd74b51f80c4bb9ff69e213c8fc6) · [호남 IS 해커톤 정리본](https://app.notion.com/p/IS-0ef1fd74b51f828fbf9181597b2a3226)
 - [활동 자료](materials/)　[Downloads](materials/Downloads) · [kim_doctor](materials/kim_doctor) · [대외활동](materials/%EB%8C%80%EC%99%B8%ED%99%9C%EB%8F%99)
 
 ---
