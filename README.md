@@ -14,6 +14,10 @@
 
 [대회 홈페이지](https://honam-is-hackathon.com/)
 
+## 프로젝트 파일
+
+- [활동 자료](materials/)　[Downloads](materials/Downloads) · [kim_doctor](materials/kim_doctor) · [대외활동](materials/%EB%8C%80%EC%99%B8%ED%99%9C%EB%8F%99)
+
 ---
 
 [김지후 · 전체 프로젝트](https://github.com/tonykimc06)
