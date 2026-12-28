@@ -12,7 +12,7 @@
 
 예를 들어 등록량 55톤과 미등록 예측량 35톤을 더하면 90톤이다. 상한을 80톤으로 가정하면 10톤이 분산 대상이다. 발표 자료에 사용한 예시다.
 
-[대회 홈페이지](https://honam-is-hackathon.com/)
+[최우수상 상장(PDF)](materials/%EB%8C%80%EC%99%B8%ED%99%9C%EB%8F%99/%ED%98%B8%EB%82%A8IS%ED%95%B4%EC%BB%A4%ED%86%A4/%EC%B5%9C%EC%9A%B0%EC%88%98%EC%83%81_%EC%83%81%EC%9E%A5.pdf) · [대회 홈페이지](https://honam-is-hackathon.com/)
 
 ## 프로젝트 파일
 
